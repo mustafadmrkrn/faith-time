@@ -1,0 +1,23 @@
+node_modules/
+.firebase/
+firebase-debug.log
+*.log
+.DS_Store
+
+# build output (created by `npm run build`)
+public/app.js
+public/app.js.map
+public/admin.js
+public/admin.js.map
+public/fonts/
+
+# native shells (create with `npx cap add ios`; commit them when you start the App Store work)
+# ios/
+# android/
+
+# download cache of scripts/build_books_data.py
+.cache/
+
+# python bytecode
+__pycache__/
+*.pyc

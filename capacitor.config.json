@@ -1,0 +1,10 @@
+{
+  "appId": "com.mustafadmrkrn.faithtime",
+  "appName": "Faith & Time",
+  "webDir": "public",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#0a1022",
+    "allowsLinkPreview": false
+  }
+}

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" data-phase="day">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Faith &amp; Time</title>
+<meta name="description" content="Faith &amp; Time — prayer times, the holy days of every religion and sacred texts, in 15 languages, under a sky that follows your day.">
+<meta name="theme-color" content="#0a1022">
+<meta name="color-scheme" content="dark">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<div class="sayfa">
+  <header class="ust">
+    <a class="marka" href="./" aria-label="Faith &amp; Time">
+      <svg class="logo" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true">
+        <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#6d8cff"/></linearGradient></defs>
+        <rect width="64" height="64" rx="16" fill="#0d1733"/>
+        <circle cx="32" cy="32" r="19" fill="none" stroke="url(#lg)" stroke-width="3.5"/>
+        <path d="M32 19v13l8 5" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="48" cy="16" r="5" fill="#f2c265"/>
+      </svg>
+      <span class="marka-yazi">
+        <h1>Faith <em>&amp;</em> Time</h1>
+        <small data-t="tagline"></small>
+      </span>
+    </a>
+    <div class="secim">
+      <label><span data-t="dil"></span><select id="dilSec"></select></label>
+      <label><span data-t="il"></span><select id="il"></select></label>
+      <label><span data-t="ilce"></span><select id="ilce"></select></label>
+      <div class="yerara">
+        <label><span data-t="yerAra"></span><input id="yerAra" type="search" autocomplete="off" autocapitalize="words" spellcheck="false" maxlength="60" role="combobox" aria-expanded="false" aria-controls="yerSonuc" aria-autocomplete="list"></label>
+        <ul id="yerSonuc" role="listbox" hidden></ul>
+      </div>
+      <button id="konum" class="ikincil" data-t="konum"></button>
+      <button id="profilAc" class="ikincil" data-t="profil"></button>
+    </div>
+    <div id="konumMesaj" role="status"></div>
+  </header>
+
+  <main>
+    <section class="gok cam" id="gok">
+      <div class="gok-ust">
+        <div>
+          <div id="selam"></div>
+          <div id="kimlik"></div>
+          <div id="yer"></div>
+          <div id="saat">--:--:--</div>
+          <div id="tarih"></div>
+          <div id="hicri"></div>
+        </div>
+        <div id="geriSayim">...</div>
+      </div>
+      <div class="cizelge" id="cizelge" aria-hidden="true"></div>
+      <ul class="vakitler" id="vakitler"></ul>
+      <div class="ezan" id="ezanSerit" hidden>
+        <button id="ses"></button>
+        <button id="durdur" class="ikincil" data-t="sesDurdur"></button>
+        <span id="sesMesaj"></span>
+        <audio id="ezan" src="ezan.mp3" preload="none"></audio>
+      </div>
+    </section>
+
+    <section class="takvim cam" id="takvimKart" aria-labelledby="tkBaslik">
+      <div class="tk-ust">
+        <h2 id="tkBaslik" data-t="takvim"></h2>
+        <div class="tk-ay">
+          <button id="oncekiAy" class="ikincil" aria-label="‹">‹</button>
+          <div id="ayAdi" aria-live="polite"></div>
+          <button id="sonrakiAy" class="ikincil" aria-label="›">›</button>
+          <button id="bugunBtn" class="ikincil" data-t="bugun"></button>
+        </div>
+      </div>
+      <div class="tk-arac">
+        <div id="cipler" class="cipler"></div>
+        <label class="alan hicri-kayma"><span data-t="hicriDuzelt"></span>
+          <select id="hicriKayma"><option value="-1">-1</option><option value="0" selected>0</option><option value="1">+1</option></select></label>
+      </div>
+      <div class="tk-govde">
+        <div><div class="izgara" id="izgara"></div></div>
+        <div class="liste" id="liste"></div>
+      </div>
+      <p class="yaklasik" id="yaklasik"></p>
+    </section>
+
+    <section class="kitaplar cam" id="kitapKart" aria-labelledby="kBaslik">
+      <div class="tk-ust">
+        <h2 id="kBaslik" data-t="kitaplar"></h2>
+        <div class="tk-ay">
+          <button id="kKucuk" class="ikincil" aria-label="A−">A−</button>
+          <button id="kBuyuk" class="ikincil" aria-label="A+">A+</button>
+        </div>
+      </div>
+      <div id="kitapCipler" class="cipler tk-arac"></div>
+      <div class="kt-araclar">
+        <label class="alan" id="kSecWrap" hidden><span data-t="kitap"></span><select id="kSec"></select></label>
+        <label class="alan"><span data-t="bolum"></span><select id="kBolum"></select></label>
+        <label class="alan"><span data-t="okumaDili"></span><select id="kDil"></select></label>
+        <label class="alan" id="kSurumWrap"><span data-t="cevirmen"></span><select id="kSurum"></select></label>
+        <label class="kt-onay"><input type="checkbox" id="kOrj" checked><span data-t="orijinal"></span></label>
+      </div>
+      <div id="kMetin" class="kt-metin" aria-live="polite" tabindex="0"></div>
+      <div class="butonlar kt-nav">
+        <button id="kOnce" class="ikincil" data-t="onceki"></button>
+        <button id="kSonra" class="ikincil" data-t="sonraki"></button>
+      </div>
+      <p class="yaklasik" id="kKaynak"></p>
+      <p class="yaklasik" data-t="kitapNot"></p>
+    </section>
+
+    <div class="alt">
+      <section class="kart cam">
+        <h2 data-t="hava"></h2>
+        <div id="hava"></div>
+        <div class="gunler" id="gunler"></div>
+      </section>
+      <section class="kart cam">
+        <h2 data-t="notlar"></h2>
+        <input type="date" id="notTarihi" aria-label="Date">
+        <textarea id="notAlani" aria-label="Note"></textarea>
+        <div class="butonlar">
+          <button id="kaydet" data-t="kaydet"></button>
+          <button id="degistir" class="ikincil" data-t="degistir"></button>
+          <button id="sil" class="sil" data-t="sil"></button>
+          <button id="yedekAl" class="ikincil" data-t="yedekAl"></button>
+          <button id="yedekYukle" class="ikincil" data-t="yedekYukle"></button>
+          <input type="file" id="dosya" accept=".json" hidden>
+        </div>
+        <div id="mesaj" role="status"></div>
+        <div id="notListesi"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <a href="privacy.html" data-t="gizlilik"></a> ·
+    <a href="https://aladhan.com" target="_blank" rel="noopener">AlAdhan</a> ·
+    <a href="https://www.hebcal.com" target="_blank" rel="noopener">Hebcal</a> ·
+    <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a> ·
+    <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> ·
+    <a href="https://mymemory.translated.net" target="_blank" rel="noopener">MyMemory</a> ·
+    <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria</a> ·
+    <a href="https://suttacentral.net" target="_blank" rel="noopener">SuttaCentral</a> ·
+    <a href="https://bible.helloao.org" target="_blank" rel="noopener">Free Use Bible API</a>
+  </footer>
+</div>
+
+<div class="skybar cam" id="skyBar" role="group" aria-label="Day cycle">
+  <span class="skybar-ad" data-t="gunDongusu"></span>
+  <input type="range" id="skyScrub" min="0" max="1439" step="5" aria-label="Day cycle">
+  <output id="skyTime">--:--</output>
+  <button id="skyLive" class="ikincil" data-t="canli"></button>
+</div>
+
+<dialog id="profilDg" aria-labelledby="pBaslik">
+  <form class="dg" id="profilForm" method="dialog">
+    <h2 id="pBaslik" data-t="profil"></h2>
+    <div class="iki-sutun">
+      <label class="alan"><span data-t="ad"></span><input id="pAd" autocomplete="off" maxlength="40"></label>
+      <label class="alan"><span data-t="soyad"></span><input id="pSoyad" autocomplete="off" maxlength="40"></label>
+    </div>
+    <label class="alan"><span data-t="yas"></span><input id="pYas" type="number" min="0" max="120" inputmode="numeric"></label>
+    <div class="iki-sutun">
+      <label class="alan"><span data-t="din"></span><select id="pDin"></select></label>
+      <label class="alan"><span data-t="mezhep"></span><select id="pMezhep"></select></label>
+    </div>
+    <label class="kt-onay onay"><input type="checkbox" id="pOnay"><span data-t="onay"></span></label>
+    <p class="soluk" id="pOnayNot"></p>
+    <p class="soluk" id="pDurum" role="status"></p>
+    <div class="butonlar">
+      <button type="button" id="pSil" class="sil" data-t="verimiSil"></button>
+      <button type="button" id="pAtla" class="ikincil" data-t="atla"></button>
+      <button type="submit" id="pKaydet" data-t="kaydet"></button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="olayDg" aria-labelledby="oBaslik">
+  <div class="dg">
+    <div class="bar" id="oBar"></div>
+    <h2 id="oBaslik"></h2>
+    <div id="oEtiket"></div>
+    <div class="soluk" id="oTarih"></div>
+    <p id="olayAciklama"></p>
+    <div class="soluk" id="oCeviriNot"></div>
+    <div class="butonlar"><button id="oKapat" class="ikincil" data-t="kapat"></button></div>
+  </div>
+</dialog>
+
+<noscript><p style="position:relative;z-index:2;padding:24px;color:#fff">Faith &amp; Time needs JavaScript.</p></noscript>
+<script src="app.js" defer></script>
+</body>
+</html>

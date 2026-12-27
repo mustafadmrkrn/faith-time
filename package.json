@@ -1,0 +1,26 @@
+{
+  "name": "faith-time",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Faith & Time \u2014 prayer times, the holy days of every religion and sacred texts, in 15 languages.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "start": "npm run build && node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/check.mjs",
+    "deploy": "npx --yes firebase-tools deploy",
+    "test:rules": "npx --yes firebase-tools emulators:exec --only firestore --project demo-faith-time \"node --test tests/rules.test.mjs\""
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "firebase": "^13.5.1"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^6.0.0",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "@fontsource/amiri-quran": "^6.0.0",
+    "esbuild": "^0.28.2"
+  }
+}

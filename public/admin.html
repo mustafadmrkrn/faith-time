@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Faith &amp; Time — Admin</title>
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Manrope Variable",system-ui,sans-serif;background:radial-gradient(1000px 600px at 10% -10%,#233a73,transparent 60%),#0a1022;color:#f4f7fb;min-height:100vh;padding:24px}
+  .wrap{max-width:1200px;margin:0 auto}
+  h1{font-size:1.5rem;margin:0 0 4px}
+  h1 em{font-style:normal;color:#5eead4}
+  p{color:rgba(244,247,251,.75)}
+  button{font:inherit;font-weight:800;border:0;border-radius:10px;padding:9px 16px;cursor:pointer;background:#5eead4;color:#06121f}
+  button.sil{background:#b02a37;color:#fff;padding:5px 10px;font-size:.8rem}
+  button.ikincil{background:rgba(255,255,255,.14);color:#fff}
+  input{font:inherit;color:#fff;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:9px 12px;min-width:240px}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:16px 0}
+  .kutu{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:16px;padding:16px 18px;margin:14px 0}
+  .chip{display:inline-block;margin:3px 6px 3px 0;padding:4px 11px;border-radius:99px;background:rgba(255,255,255,.14);font-size:.85rem;font-weight:700}
+  .big{font-size:2.2rem;font-weight:800;color:#ffd98a}
+  .scroll{overflow:auto;border-radius:14px;border:1px solid rgba(255,255,255,.2)}
+  table{border-collapse:collapse;width:100%;font-size:.88rem;min-width:860px}
+  th,td{padding:8px 10px;text-align:start;border-bottom:1px solid rgba(255,255,255,.12);white-space:nowrap}
+  th{position:sticky;top:0;background:#16234a;font-size:.76rem;text-transform:uppercase;letter-spacing:.05em}
+  code{background:rgba(255,255,255,.12);padding:2px 6px;border-radius:6px;user-select:all}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Faith <em>&amp;</em> Time — Admin</h1>
+  <p id="durum" role="status">Loading…</p>
+  <div class="bar"><button id="giris">Sign in with Google</button><button id="cikis" class="ikincil" hidden>Sign out</button></div>
+  <div class="kutu" id="uidKutu" hidden>Your user id: <code id="uid"></code></div>
+
+  <section id="panel" hidden>
+    <div class="kutu"><div>Registrations</div><div class="big" id="toplam">0</div><div id="dinler"></div><div id="diller"></div></div>
+    <div class="bar"><input id="ara" type="search" placeholder="Search name, religion, language…" aria-label="Search"><button id="csv" class="ikincil">Export CSV</button></div>
+    <div class="scroll"><table id="tablo">
+      <thead><tr><th>Created (UTC)</th><th>First name</th><th>Last name</th><th>Age</th><th>Religion</th><th>Denomination</th><th>Lang</th><th>Platform</th><th></th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table></div>
+    <p>These records contain sensitive personal data (religion). Export and share them only when you have to, and delete on request.</p>
+  </section>
+</div>
+<script src="admin.js" defer></script>
+</body>
+</html>

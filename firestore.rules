@@ -1,0 +1,68 @@
+rules_version = '2';
+
+// Faith & Time — Firestore security rules.
+// One registration document per signed-in (anonymous) user: registrations/{uid}.
+// - The owner can create / update / delete / read only their own document.
+// - Admins (a document exists at admins/{uid}) can read and delete every registration.
+// - Everything else is denied.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn() && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    function str(v, max) {
+      return v is string && v.size() <= max;
+    }
+
+    function validProfile(d) {
+      return d.keys().hasOnly([
+               'firstName', 'lastName', 'age', 'religion', 'denomination', 'language',
+               'consentVersion', 'consentAt', 'createdAt', 'updatedAt', 'platform', 'appVersion'
+             ])
+          && d.keys().hasAll(['religion', 'language', 'consentVersion', 'consentAt', 'createdAt', 'updatedAt'])
+          && str(d.get('firstName', ''), 40)
+          && str(d.get('lastName', ''), 40)
+          && (d.get('age', null) == null || (d.age is int && d.age >= 16 && d.age <= 120))
+          && d.religion in ['none', 'islam', 'christian', 'judaism', 'hindu', 'buddhism', 'sikh', 'jain', 'bahai', 'zoroastrian', 'eastasian', 'shaman']
+          && str(d.get('denomination', ''), 40)
+          && d.language in ['tr', 'en', 'zh', 'hi', 'es', 'fr', 'ar', 'bn', 'pt', 'ru', 'ur', 'id', 'de', 'ja', 'ko']
+          && str(d.consentVersion, 20)
+          && d.consentAt is timestamp
+          && str(d.get('platform', 'web'), 20)
+          && str(d.get('appVersion', ''), 20);
+    }
+
+    match /registrations/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+
+      allow create: if signedIn() && request.auth.uid == uid
+                    && validProfile(request.resource.data)
+                    && request.resource.data.createdAt == request.time
+                    && request.resource.data.updatedAt == request.time;
+
+      allow update: if signedIn() && request.auth.uid == uid
+                    && validProfile(request.resource.data)
+                    && request.resource.data.createdAt == resource.data.createdAt
+                    && request.resource.data.updatedAt == request.time;
+
+      allow delete: if signedIn() && (request.auth.uid == uid || isAdmin());
+    }
+
+    // Admin list: a user may only check whether *they themselves* are an admin.
+    // Create admin documents by hand in the Firebase console (see KURULUM-TR.md).
+    match /admins/{uid} {
+      allow get: if signedIn() && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
