@@ -1,0 +1,99 @@
+@Köken|Temel inançlar|İbadet ve yaşam|Kutsal metinler|Kollar ve mezhepler|Bu bir özettir; inanç ve uygulamalar topluluktan topluluğa değişebilir.
+#islam
+o İslam, 7. yüzyılın başında Arap Yarımadası'nda, Mekke ve Medine'de Hz. Muhammed'in tebliğiyle ortaya çıktı. “İslam” kelimesi Allah'a teslimiyet ve barış anlamlarıyla ilişkilidir. Müslümanlar bunu yeni bir din değil, Âdem'den İbrahim, Musa ve İsa'ya uzanan tevhid çağrısının son halkası olarak görür.
+b Allah birdir, eşi ve benzeri yoktur. İmanın başlıca esasları Allah'a, meleklere, kutsal kitaplara, peygamberlere, ahiret gününe ve kadere inanmaktır. Muhammed son peygamberdir. İnsan yaptıklarından sorumludur ve ölümden sonra hesap verecektir; adalet, merhamet ve güzel ahlak merkezdedir.
+p İslam'ın beş şartı kelime-i şehadet, günde beş vakit namaz, ramazan orucu, zekât ve gücü yetenin ömründe bir kez hac yapmasıdır. Cuma namazı topluca kılınır, camiler ibadet ve buluşma yeridir. Ramazan Bayramı ve Kurban Bayramı en büyük bayramlardır. Helal beslenme ve yardımlaşma günlük hayatın parçasıdır.
+t Kur'an, Müslümanlara göre Allah'ın Arapça olarak vahyettiği sözüdür; 114 sureden oluşur. Peygamber'in söz ve uygulamaları hadis ve sünnet yoluyla aktarılır.
+hanafi|Sünni – Hanefi|Ebu Hanife'ye dayanır; akıl yürütmeye (kıyas) geniş yer verir. Türkiye, Balkanlar, Orta ve Güney Asya'da yaygındır.
+shafii|Sünni – Şafii|İmam Şafii'nin hukuk usulünü izler. Doğu Afrika, Güneydoğu Asya, Mısır ve Kürt nüfusun yaşadığı bölgelerde yaygındır.
+maliki|Sünni – Maliki|Malik bin Enes'e dayanır; Medine halkının uygulamasına önem verir. Kuzey ve Batı Afrika'da yaygındır.
+hanbali|Sünni – Hanbeli|Ahmed bin Hanbel'i izler; ayet ve hadis metnine güçlü biçimde bağlıdır. Daha çok Arap Yarımadası'nda görülür.
+twelver|Şii – On İki İmam (Caferi)|Peygamber'den sonra önderliğin Ali ve soyundan gelen on iki imama ait olduğuna inanır; on ikinci imam Mehdi gaybettedir. İran, Irak, Azerbaycan ve Lübnan'da yaygındır.
+ismaili|Şii – İsmaili|İmamet çizgisini İsmail bin Cafer üzerinden sürdürür; Kur'an'ın iç (batıni) anlamına önem verir. En büyük kolu Ağa Han'ı imam kabul eder.
+zaidi|Şii – Zeydi|Zeyd bin Ali'yi izler; fıkıhta Sünniliğe en yakın Şii kol sayılır. Başlıca Yemen'de yaşar.
+alevi|Alevi-Bektaşi|Ali ve Ehl-i Beyt sevgisi merkezdedir; Hacı Bektaş Veli önemli rehberdir. İbadet cemevinde, dede önderliğinde, semah ve deyişlerle yapılan cemdir. Anadolu ve Balkanlar'da yaygındır.
+ibadi|İbadi|Sünni ve Şii ayrımından önceki erken dönemde şekillenen ayrı bir koldur; ılımlı ve topluluk merkezlidir. Umman'da çoğunluktadır.
+sufi|Tasavvuf / Sufi|Ayrı bir mezhep değil, İslam'ın manevi boyutudur. Zikir, nefis terbiyesi ve Allah sevgisi öne çıkar; Mevlevilik ve Nakşibendilik bilinen tarikatlardandır.
+#christian
+o Hristiyanlık, 1. yüzyılda Roma yönetimindeki Filistin'de, Yahudi gelenek içinde Nasıralı İsa'nın öğretisi etrafında doğdu. Elçilerinin, özellikle Pavlus'un yolculuklarıyla Akdeniz dünyasına yayıldı; 4. yüzyılda Roma İmparatorluğu'nda resmî din oldu. Bugün dünyada en çok mensubu olan dindir.
+b Tek Tanrı'ya inanılır; çoğu Hristiyan Tanrı'yı Baba, Oğul ve Kutsal Ruh olarak üçlü birlik (Teslis) içinde kabul eder. İsa'nın Tanrı'nın Oğlu ve Mesih olduğuna, çarmıhta öldüğüne ve üçüncü gün dirildiğine inanılır. Kurtuluş, Tanrı'nın lütfu ve imanla ilişkilendirilir; Tanrı ve komşu sevgisi temel buyruktur.
+p Pazar ayinleri, dua, vaftiz ve Rab'bin Sofrası (Efkaristiya) başlıca ibadetlerdir. Noel İsa'nın doğumunu, Paskalya dirilişini kutlar. Büyük Perhiz hazırlık ve oruç dönemidir. Yardım işleri, okul ve hastaneler Hristiyan yaşamında önemli yer tutar.
+t Kutsal Kitap (İncil), Yahudi kutsal yazılarına dayanan Eski Ahit ile İsa'nın hayatını ve ilk Hristiyanları anlatan Yeni Ahit'ten oluşur. Kiliseler Eski Ahit'te yer alan kitap sayısında farklılaşır.
+catholic|Katolik|Roma piskoposu olan Papa'nın önderliğindeki en büyük kilisedir. Yedi sakrament, Meryem ve azizlere saygı önemlidir.
+orthodox|Ortodoks|Özerk ulusal kiliselerden oluşan bir birliktir; İstanbul Ekümenik Patriği onursal önderdir. İkonalar, ayin geleneği ve kesintisiz apostolik miras öne çıkar.
+protestant|Protestan|16. yüzyılda Luther ve Calvin gibi reformcularla doğdu. Kutsal Kitap'ın otoritesini ve imanla aklanmayı vurgular; Lutherci, Reform, Baptist, Metodist ve Pentekostal gibi pek çok kiliseyi kapsar.
+anglican|Anglikan|16. yüzyılda İngiltere Kilisesi'nden gelişti. Katolik ayin mirasıyla Reform düşüncesini birleştirir; Canterbury Başpiskoposu sembolik önderdir.
+armenian|Ermeni Apostolik|Geleneğe göre havariler Taddeus ve Bartalmay'a dayanır; Ermenistan 4. yüzyıl başında Hristiyanlığı devlet dini yapan ilk ülke sayılır. Doğu Ortodoks (Oryantal) ailesindendir.
+coptic|Kıpti / Etiyopya Tewahedo|Mısır ve Etiyopya'nın köklü kiliseleridir. İsa'nın tek birleşik tabiatını vurgular; uzun oruçlar ve zengin ayin gelenekleriyle bilinir.
+#judaism
+o Yahudilik, kökleri üç bin yılı aşan, bilinen en eski tektanrılı dinlerden biridir. Geleneğe göre Tanrı İbrahim'le bir ahit yapmış, Musa aracılığıyla Sina Dağı'nda İsrail halkına Tevrat'ı vermiştir. Hem bir din hem de bir halkın tarihi ve kültürüdür.
+b Tanrı tektir, bedensizdir ve tarihte etkindir. İsrail halkı ile Tanrı arasındaki ahit, emirlere (mitsvot) uymayı gerektirir. Adalet, hayırseverlik ve “dünyayı onarma” (tikkun olam) önemlidir. Birçok Yahudi gelecekte Mesih'in geleceğine ve barış çağına inanır.
+p Cuma akşamından cumartesi akşamına süren Şabat, dinlenme ve dua günüdür. Günde üç vakit dua edilir; sinagog ibadet ve öğrenim yeridir. Koşer beslenme kuralları vardır. Roş Aşana, Yom Kipur, Sukot, Hanuka ve Pesah başlıca bayramlardır.
+t Tanah (Tevrat, Peygamberler ve Yazılar) temel metindir. Sözlü geleneği toplayan Mişna ve Talmud, hukuk ve yorumun ana kaynağıdır.
+orthodox|Ortodoks|Tevrat'ı ve sözlü yasayı Tanrı'dan gelen bağlayıcı kurallar olarak kabul eder; Halaha'ya titizlikle uyar.
+hasidic|Hasidik|18. yüzyılda Doğu Avrupa'da Baal Şem Tov ile doğdu. Sevinçli ibadeti, mistisizmi ve “rebbe” denen manevi öndere bağlılığı vurgular.
+conservative|Muhafazakâr|Geleneksel yasayı korurken tarihsel gelişimini dikkate alır; değişiklikleri din âlimleri kurulları aracılığıyla yapar.
+reform|Reform|19. yüzyılda Almanya'da gelişti. Ahlaki öğretiyi öne çıkarır, ritüel kuralları çağa göre yorumlar ve kadın-erkek eşitliğini benimser.
+karaite|Karay|Yalnızca yazılı Kutsal Kitap'ı bağlayıcı sayar; Talmud'un otoritesini kabul etmez. Küçük bir topluluktur.
+samaritan|Samiri|Yalnızca kendi Tevrat metnini kabul eder, kutsal merkezi Gerizim Dağı'dır. Birkaç yüz kişilik çok eski bir topluluktur.
+#hindu
+o Hinduizm, tek bir kurucusu olmayan, Hint alt kıtasında binlerce yılda şekillenen geleneklerin bütünüdür. Mensupları ona sık sık “Sanatana Dharma”, yani ebedî düzen der. Dünyanın en kalabalık üçüncü dinidir.
+b Birçok Hindu, her şeyin temelinde tek bir yüce gerçeklik (Brahman) bulunduğuna ve tanrı-tanrıçaların onun farklı yüzleri olduğuna inanır. Ruh (atman) doğum-ölüm döngüsünde (samsara) yeniden doğar; eylemlerin sonucu (karma) bunu etkiler. Amaç, döngüden kurtuluştur (mokşa). Dharma, doğru yaşama ve sorumluluktur.
+p Evde ve tapınakta puja (tapınma), mantra, meditasyon, yoga ve hac yaygındır. Diwali ışık bayramı, Holi renk bayramıdır; Navaratri ve Ganeş Çaturthi de coşkuyla kutlanır. Şiddetsizlik (ahimsa) birçok Hindu için vejetaryenliğe yol açar.
+t Vedalar ve Upanişadlar en eski metinlerdir. Ramayana ve Mahabharata destanları, özellikle Mahabharata içindeki Bhagavad Gita ve Puranalar çok okunur.
+vaishnava|Vaişnava|Yüce tanrı olarak Vişnu'ya ve onun Rama, Krişna gibi bedenlenmelerine yönelir; sevgiyle bağlılık (bhakti) öne çıkar.
+shaiva|Şaiva|Şiva'yı yüce gerçeklik sayar; meditasyon, yoga ve zühd geleneği güçlüdür.
+shakta|Şakta|İlahî gücü Ana Tanrıça (Şakti; Durga, Kali) olarak tapınır; Bengal ve Assam'da yaygındır.
+smarta|Smarta|Advaita felsefesine yakındır; Vişnu, Şiva, Devi, Surya ve Ganeşa gibi tanrıları tek gerçeğin görünümleri olarak birlikte anar.
+#buddhism
+o Budizm, yaklaşık 2500 yıl önce Hindistan'ın kuzeyinde Siddhartha Gautama'nın öğretisiyle doğdu. Aydınlanmaya ulaştığı için ona “Buda”, yani uyanmış kişi denir. Öğreti Asya boyunca yayıldı ve bugün tüm dünyada uygulanır.
+b Dört Yüce Gerçek temeldir: hayatta acı (dukkha) vardır; acının kaynağı tutkuyla bağlanmadır; acı sona erebilir; bunun yolu Sekiz Aşamalı Yol'dur. Her şey geçicidir ve değişmez bir benlik yoktur. Nihai hedef nirvanadır. Yaratıcı bir tanrı inancı merkezde değildir.
+p Meditasyon, ahlak ilkeleri (öldürmemek, çalmamak, yalan söylememek vb.), şefkat ve cömertlik uygulanır. Keşiş ve rahibe toplulukları (sangha) öğretiyi korur. Vesak, Buda'nın doğumu, aydınlanması ve vefatıyla ilişkilendirilen en önemli gündür.
+t Pali Kanonu (Tipitaka), Mahayana sutraları ve Tibet kanonu başlıca derlemelerdir. Dhammapada en sevilen kısa metinlerdendir.
+theravada|Theravada|“Büyüklerin öğretisi”; Pali Kanonu'na dayanır ve manastır yaşamını vurgular. Sri Lanka, Tayland, Myanmar ve Kamboçya'da yaygındır.
+mahayana|Mahayana|“Büyük araç”; tüm canlıların kurtuluşu için çalışan bodhisattva idealini öne çıkarır. Çin, Japonya, Kore ve Vietnam'da yaygındır.
+vajrayana|Vajrayana (Tibet)|Mantra, görselleştirme ve ustadan aktarılan tantrik uygulamalar kullanır. Tibet, Bhutan ve Moğolistan'da yaygındır; Dalai Lama tanınmış bir öğretmenidir.
+zen|Zen|Mahayana içinden doğdu; oturarak meditasyonu (zazen) ve doğrudan kavrayışı merkeze alır. Japonya'da, Çin'de Chan adıyla bilinir.
+#sikh
+o Sih dini, 15. yüzyılın sonunda Pencap'ta Guru Nanak ile başladı. Onu izleyen dokuz guru topluluğu şekillendirdi; onuncu guru Gobind Singh'ten sonra rehberlik kutsal kitaba ve topluluğa geçti.
+b Tek, biçimsiz bir Tanrı vardır ve herkes O'nun önünde eşittir; kast ayrımı reddedilir. Tanrı'yı anmak, dürüst emekle geçinmek ve kazancı paylaşmak temel ilkelerdir. Yeniden doğuş döngüsünden kurtuluş, Tanrı'nın lütfu ve adanmış yaşamla olur.
+p Gurdwara'da ilahiler (kirtan) söylenir; herkese ücretsiz yemek sunulan ortak mutfak (langar) simgedir. Khalsa'ya katılanlar beş simgeyi taşır: kesilmemiş saç, tarak, çelik bilezik, özel iç giysi ve küçük kılıç. Vaisakhi ve Guru Nanak'ın doğum günü büyük bayramlardır.
+t Guru Granth Sahib yaşayan guru sayılır; Sih guruların yanında Hindu ve Müslüman ermişlerin şiirlerini de içerir.
+sikh|Sih|Ana gövde ortak kutsal kitap ve Sikh Rehat Maryada denen davranış kuralları etrafında birleşir; Khalsa üyeliği kişinin bağlılık düzeyine göre seçilir.
+#jain
+o Jainizm, Hindistan'ın en eski geleneklerindendir. Yirmi dört Tirthankara (yol açan) zincirinin sonuncusu Mahavira, yaklaşık MÖ 6. yüzyılda yaşamış ve Buda'nın çağdaşı olmuştur.
+b Evren ezelîdir, yaratıcı tanrı yoktur. Her canlının ruhu vardır; karma ruha yapışan ince bir madde gibi düşünülür. Şiddetsizlik (ahimsa) en yüce ilkedir; doğruluk, çalmamak, cinsel ölçülülük ve mülksüzlük onu tamamlar. Gerçeğin çok yönlü olduğunu söyleyen anekantavada önemlidir.
+p Sıkı vejetaryenlik, oruç, meditasyon ve canlılara zarar vermemeye özen gösterilir. Paryuşana, oruç ve af dileme dönemidir. Mahavira Jayanti doğum günü, Diwali ise onun kurtuluşa erdiği gün olarak anılır.
+t Agamalar ve sonraki yorum metinleri kaynaktır; Tattvartha Sutra her iki ana kolca saygı görür.
+svetambara|Svetambara|“Beyaz giyinenler”; keşiş ve rahibeleri beyaz giyer, Agama metinlerinin korunduğunu kabul eder. Gujarat ve Rajasthan'da yaygındır.
+digambara|Digambara|“Gökyüzünü giyinenler”; en ileri keşişleri tam mülksüzlük için giysi kullanmaz. Güney Hindistan'da güçlüdür.
+#bahai
+o Bahâî Dini 19. yüzyılda İran'da doğdu. Bab'ın hazırlayıcı çağrısının ardından Bahaullah (1817–1892) yeni bir ilahî mesaj getirdiğini ilan etti.
+b Tanrı birdir, büyük dinlerin kaynağı ortaktır ve insanlık tek bir ailedir. Tanrı tarih boyunca İbrahim, Musa, Buda, İsa, Muhammed ve Bahaullah gibi elçilerle aşamalı olarak seslenmiştir. Kadın-erkek eşitliği, önyargıların kaldırılması, bilim ile dinin uyumu ve dünya barışı temel ilkelerdir.
+p Günlük zorunlu dua ve yılda on dokuz günlük oruç vardır; ruhban sınıfı yoktur, topluluk seçilmiş kurullarca yönetilir. Nevruz yeni yıldır, Ridvan en önemli bayramdır. Merkez İsrail'deki Hayfa ve Akka'dadır.
+t Bahaullah'ın Kitab-ı Akdes ve Kitab-ı İkan adlı eserleri başta olmak üzere Bab, Bahaullah ve Abdülbaha'nın yazıları.
+bahai|Bahâî|Topluluk bölünmeyi önlemek için tek bir yönetim düzenini korur; en üst kurum Yüce Adalet Evi'dir.
+#zoroastrian
+o Zerdüştlük, eski İran'da peygamber Zerdüşt'ün öğretisiyle ortaya çıktı; dünyanın en eski yaşayan dinlerindendir ve Pers imparatorluklarında etkili oldu.
+b Bilge Tanrı Ahura Mazda iyiliğin ve düzenin (aşa) kaynağıdır. İyilik ile yalan ve yıkım gücü arasında bir mücadele vardır; insan özgür iradesiyle taraf seçer. “İyi düşünce, iyi söz, iyi iş” temel öğüttür. Yargı, cennet ve dünyanın yenilenmesi inançları bulunur.
+p Ateş, arılığın ve ilahî ışığın simgesi olarak ateşgedelerde korunur; ateşe tapılmaz. Gençler kusti denen kuşağı takarak topluluğa katılır. Nevruz ve mevsim şenlikleri (gahambar) kutlanır.
+t Avesta kutsal derlemedir; en eski bölümü Zerdüşt'e atfedilen Gatha ilahileridir.
+parsi|Zerdüşt / Pars|İran'daki Zerdüştler ile yüzyıllar önce Hindistan'a göç eden Parsiler başlıca iki topluluktur; takvim ve kimi gelenekleri farklıdır.
+#eastasian
+o Bu başlık Doğu Asya'da iç içe yaşayan gelenekleri bir araya getirir: Çin'de Taoizm, Konfüçyüsçülük ve halk inançları, Japonya'da Şinto. Birçok kişi aynı anda birkaçını, Budizm'le birlikte uygular.
+b Uyum ana düşüncedir: insanla doğa, aile, toplum ve ataları arasında denge. Taoizm Tao'ya (yol) uymayı, Konfüçyüsçülük erdem ve sorumlu ilişkileri, Şinto ise kami denen kutsal varlıklara saygıyı ve arınmayı vurgular.
+p Ata anma, tapınak ve türbe ziyaretleri, tütsü ve adak sunma, mevsim bayramları yaygındır. Ay Yeni Yılı, Qingming, Güz Ortası Bayramı ve Japonya'da yeni yıl ziyareti (hatsumode) öne çıkar.
+t Tao Te Ching ve Zhuangzi, Konfüçyüs'ün Seçmeler'i ve klasikler; Şinto için Kojiki ve Nihon Shoki anlatıları.
+tao|Taoizm|Laozi ve Zhuangzi'ye bağlanır; zorlamadan eylemi (wu wei), sadeliği ve doğallığı öğütler. Rahipleri, tapınakları ve beden-ruh geliştirme uygulamaları vardır.
+confucian|Konfüçyüsçülük|Konfüçyüs'ün (MÖ 551–479) öğretisidir; insanlık sevgisi (ren), töre ve nezaket (li), ana babaya saygı esastır. Din mi felsefe mi olduğu tartışılır.
+shinto|Şinto|Japonya'nın yerli geleneğidir; kurucusu yoktur. Tapınak kapısı torii, arınma törenleri ve yerel şenlikler (matsuri) simgesidir.
+chinesefolk|Çin halk inancı|Yerel tanrılar, koruyucu ruhlar ve atalara saygıyı Taoist, Budist ve Konfüçyüsçü unsurlarla harmanlar.
+#shaman
+o Şamanizm ve doğa inançları tek bir din değil, farklı halkların eski ve yeniden canlanan geleneklerinin genel adıdır. Çoğu sözlü aktarılmıştır ve bölgeye göre çok çeşitlidir.
+b Doğa canlı ve kutsal kabul edilir; dağ, su, ağaç ve ataların ruhları olabilir. Şaman veya kam, ritüelle görünür dünya ile ruhlar dünyası arasında aracılık eder; şifa, koruma ve denge arar.
+p Davul, ilahi ve dansla yapılan törenler, atalara ve doğaya sunular, gündönümü ve ekinoks kutlamaları yaygındır. Uygulamalar topluluğun çevresi ve geçim biçimiyle yakından bağlantılıdır.
+t Tek bir kutsal kitap yoktur; bilgi destanlar, ilahiler ve ustadan çırağa aktarımla yaşar.
+tengri|Tengricilik (Türk)|Eski Türk ve Orta Asya halklarında Gök Tanrı (Tengri), yer-su ruhları ve ata saygısı merkezdedir. Kimi gelenekleri Anadolu kültüründe izler bırakmıştır.
+mongol|Moğol / Sibirya şamanizmi|Kam davul eşliğinde esrime ile ruhlarla iletişim kurar; Buryat, Tuva, Yakut ve Moğol topluluklarında yaşar.
+muism|Kore Muismi|Çoğunlukla kadın olan “mudang”ların yönettiği kut törenleriyle şifa ve bereket istenir.
+pagan|Neo-pagan / Kelt|Hristiyanlık öncesi Avrupa inançlarını modern dönemde yeniden yorumlar; yılın sekiz mevsim bayramı yaygın olarak kutlanır.

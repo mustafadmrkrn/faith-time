@@ -1,0 +1,99 @@
+@Origins|Core beliefs|Worship and life|Sacred texts|Branches and denominations|This is a summary; beliefs and practice vary between communities.
+#islam
+o Islam arose in Arabia, in Mecca and Medina, in the early 7th century with the preaching of the Prophet Muhammad. The word is linked to submission to God and to peace. Muslims see it not as a new religion but as the final stage of the one monotheistic call running from Adam through Abraham, Moses and Jesus.
+b God is one, with no partner or equal. The main articles of faith are belief in God, angels, revealed books, prophets, the Day of Judgement and divine decree. Muhammad is the last prophet. People are accountable for their deeds; justice, mercy and good character are central.
+p The Five Pillars are the declaration of faith, five daily prayers, fasting in Ramadan, almsgiving (zakat) and, for those able, pilgrimage to Mecca once in a lifetime. Friday prayer is held in congregation. Eid al-Fitr and Eid al-Adha are the great festivals. Halal food and mutual help shape daily life.
+t The Qur'an, held to be God's word revealed in Arabic, has 114 chapters. The Prophet's sayings and example are passed down as hadith and sunnah.
+hanafi|Sunni – Hanafi|Follows Abu Hanifa and gives wide room to reasoning by analogy. Common in Turkey, the Balkans, Central and South Asia.
+shafii|Sunni – Shafi'i|Follows al-Shafi'i's legal method. Common in East Africa, Southeast Asia, Egypt and Kurdish regions.
+maliki|Sunni – Maliki|Follows Malik ibn Anas and values the practice of the people of Medina. Common in North and West Africa.
+hanbali|Sunni – Hanbali|Follows Ahmad ibn Hanbal and stays close to the text of scripture and hadith. Found mainly in Arabia.
+twelver|Shia – Twelver (Ja'fari)|Holds that leadership passed to Ali and twelve Imams of his line; the twelfth, the Mahdi, is in hiding. Common in Iran, Iraq, Azerbaijan and Lebanon.
+ismaili|Shia – Ismaili|Traces the Imamate through Ismail ibn Ja'far and stresses the inner meaning of the Qur'an. Its largest branch follows the Aga Khan.
+zaidi|Shia – Zaidi|Follows Zayd ibn Ali; often considered the Shia school closest to Sunni law. Found chiefly in Yemen.
+alevi|Alevi-Bektashi|Love of Ali and the Prophet's family is central, with Haji Bektash Veli a key guide. Worship is the cem, led by a dede, with sung poetry and the semah. Common in Anatolia and the Balkans.
+ibadi|Ibadi|A distinct branch formed early in Islamic history, separate from Sunni and Shia; moderate and community-centred. The majority tradition in Oman.
+sufi|Sufi|Not a separate sect but the mystical dimension of Islam, stressing remembrance of God (dhikr), self-discipline and divine love. The Mevlevi and Naqshbandi are well-known orders.
+#christian
+o Christianity began in 1st-century Roman Palestine, within Judaism, around the teaching of Jesus of Nazareth. His apostles, notably Paul, carried it across the Mediterranean, and in the 4th century it became the religion of the Roman Empire. It is today the world's largest religion.
+b There is one God, understood by most Christians as Trinity: Father, Son and Holy Spirit. Jesus is believed to be the Son of God and Messiah who died on the cross and rose on the third day. Salvation is tied to God's grace and to faith; love of God and neighbour is the great commandment.
+p Sunday worship, prayer, baptism and the Eucharist (Lord's Supper) are central. Christmas celebrates the birth of Jesus and Easter his resurrection. Lent is a season of preparation and fasting. Charity, schools and hospitals are an important part of Christian life.
+t The Bible: the Old Testament, rooted in Jewish scripture, and the New Testament, on the life of Jesus and the early church. Churches differ on how many books the Old Testament contains.
+catholic|Catholic|The largest church, led by the Pope, the bishop of Rome. Seven sacraments and veneration of Mary and the saints are important.
+orthodox|Eastern Orthodox|A communion of self-governing churches, with the Ecumenical Patriarch of Constantinople first in honour. Known for icons, ancient liturgy and apostolic continuity.
+protestant|Protestant|Born of the 16th-century Reformation of Luther, Calvin and others. Stresses the authority of the Bible and justification by faith; includes Lutheran, Reformed, Baptist, Methodist and Pentecostal churches.
+anglican|Anglican|Grew from the Church of England in the 16th century, combining Catholic liturgical heritage with Reformation thought; the Archbishop of Canterbury is its symbolic head.
+armenian|Armenian Apostolic|By tradition founded by the apostles Thaddeus and Bartholomew; Armenia is regarded as the first state to adopt Christianity, in the early 4th century. Part of the Oriental Orthodox family.
+coptic|Coptic / Ethiopian Tewahedo|Ancient churches of Egypt and Ethiopia that stress the one united nature of Christ; known for long fasts and rich liturgy.
+#judaism
+o Judaism is one of the oldest monotheistic religions, with roots more than three thousand years deep. By tradition God made a covenant with Abraham and gave the Torah to the people of Israel through Moses at Mount Sinai. It is both a religion and the history and culture of a people.
+b God is one, without bodily form, and active in history. The covenant calls Jews to keep the commandments (mitzvot). Justice, charity and repairing the world (tikkun olam) matter greatly. Many Jews await a future Messiah and an age of peace.
+p Shabbat, from Friday evening to Saturday evening, is a day of rest and prayer. There are three daily prayer services, and the synagogue is a house of prayer and study. Kosher rules govern food. Rosh Hashanah, Yom Kippur, Sukkot, Hanukkah and Passover are major festivals.
+t The Tanakh (Torah, Prophets and Writings) is the foundation. The Mishnah and Talmud, gathering the oral tradition, are the main source of law and interpretation.
+orthodox|Orthodox|Holds the written and oral Torah to be binding and from God, and keeps Jewish law (halakha) carefully.
+hasidic|Hasidic|Began in 18th-century Eastern Europe with the Baal Shem Tov. Stresses joyful worship, mysticism and devotion to a spiritual leader, the rebbe.
+conservative|Conservative|Keeps traditional law while recognising its historical development; changes are made through councils of scholars.
+reform|Reform|Developed in 19th-century Germany. Puts ethics first, reads ritual law in the light of the age and embraces equality of women and men.
+karaite|Karaite|Accepts only the written Hebrew Bible as binding, not the authority of the Talmud. A small community.
+samaritan|Samaritan|Accepts only its own text of the Torah, with Mount Gerizim as its holy centre. A very ancient community of a few hundred people.
+#hindu
+o Hinduism has no single founder; it is a family of traditions shaped over thousands of years in the Indian subcontinent. Followers often call it Sanatana Dharma, the eternal order. It is the world's third-largest religion.
+b Many Hindus hold that one supreme reality, Brahman, underlies everything, and that the many gods and goddesses are its faces. The self (atman) is reborn in a cycle (samsara) shaped by the results of action (karma). The goal is liberation (moksha). Dharma is right living and duty.
+p Puja (worship) at home and temple, mantra, meditation, yoga and pilgrimage are common. Diwali is the festival of lights and Holi of colours; Navaratri and Ganesh Chaturthi are widely celebrated. Non-violence (ahimsa) leads many to vegetarianism.
+t The Vedas and Upanishads are the oldest. The Ramayana and Mahabharata epics, especially the Bhagavad Gita within the latter, and the Puranas are widely loved.
+vaishnava|Vaishnava|Turns to Vishnu as supreme, and to his forms such as Rama and Krishna; loving devotion (bhakti) is central.
+shaiva|Shaiva|Holds Shiva to be the supreme reality; strong traditions of meditation, yoga and asceticism.
+shakta|Shakta|Worships the divine power as the Mother Goddess (Shakti, Durga, Kali); strong in Bengal and Assam.
+smarta|Smarta|Close to Advaita philosophy; honours Vishnu, Shiva, Devi, Surya and Ganesha together as forms of one reality.
+#buddhism
+o Buddhism began about 2,500 years ago in northern India with Siddhartha Gautama. Because he awakened, he is called the Buddha. His teaching spread across Asia and is now practised worldwide.
+b The Four Noble Truths are basic: life involves suffering; its source is craving and attachment; it can cease; the way is the Noble Eightfold Path. All things are impermanent and there is no unchanging self. The goal is nirvana. Belief in a creator god is not central.
+p Meditation, ethical precepts (not killing, stealing, lying and so on), compassion and generosity are practised. Communities of monks and nuns (sangha) preserve the teaching. Vesak, linked to the Buddha's birth, awakening and passing, is the most important day.
+t The Pali Canon (Tipitaka), the Mahayana sutras and the Tibetan canon are the main collections. The Dhammapada is a much-loved short text.
+theravada|Theravada|The Teaching of the Elders, based on the Pali Canon with a strong monastic life. Common in Sri Lanka, Thailand, Myanmar and Cambodia.
+mahayana|Mahayana|The Great Vehicle, with the ideal of the bodhisattva who works for the freedom of all beings. Common in China, Japan, Korea and Vietnam.
+vajrayana|Vajrayana (Tibetan)|Uses mantra, visualisation and tantric practices passed from teacher to student. Common in Tibet, Bhutan and Mongolia; the Dalai Lama is a well-known teacher.
+zen|Zen|Grew within Mahayana; centres on seated meditation (zazen) and direct insight. Known as Chan in China.
+#sikh
+o Sikhism began with Guru Nanak in Punjab at the end of the 15th century. Nine more Gurus shaped the community; after the tenth, Gobind Singh, guidance passed to the scripture and the community.
+b There is one formless God, and all people are equal before God; caste distinction is rejected. Remembering God, earning an honest living and sharing are basic duties. Release from rebirth comes through God's grace and a devoted life.
+p Hymns (kirtan) are sung in the gurdwara, and the free community kitchen (langar) serves everyone. Members of the Khalsa keep five signs: uncut hair, comb, steel bracelet, special undergarment and small sword. Vaisakhi and Guru Nanak's birth anniversary are great festivals.
+t The Guru Granth Sahib is revered as the living Guru; alongside the Sikh Gurus it contains verses of Hindu and Muslim saints.
+sikh|Sikh|The mainstream community unites around one scripture and a code of conduct, the Sikh Rehat Maryada; joining the Khalsa is a personal step of commitment.
+#jain
+o Jainism is one of India's oldest traditions. Mahavira, the last of twenty-four Tirthankaras (ford-makers), lived around the 6th century BCE and was a contemporary of the Buddha.
+b The universe is eternal, with no creator god. Every living being has a soul; karma is thought of as fine matter clinging to it. Non-violence (ahimsa) is the highest principle, with truthfulness, not stealing, chastity and non-possession. Anekantavada teaches that truth has many sides.
+p Strict vegetarianism, fasting, meditation and great care not to harm living things. Paryushana is a season of fasting and asking forgiveness. Mahavira Jayanti marks his birth and Diwali his liberation.
+t The Agamas and later commentaries; the Tattvartha Sutra is respected by both main branches.
+svetambara|Svetambara|The white-clad: monks and nuns wear white, and hold that the Agama texts survive. Common in Gujarat and Rajasthan.
+digambara|Digambara|The sky-clad: the most advanced monks own nothing, not even clothes. Strong in southern India.
+#bahai
+o The Bahá'í Faith arose in 19th-century Iran. After the Báb prepared the way, Bahá'u'lláh (1817–1892) declared that he brought a new message from God.
+b God is one, the great religions share one source and humanity is one family. God has spoken progressively through messengers such as Abraham, Moses, Buddha, Jesus, Muhammad and Bahá'u'lláh. Equality of women and men, ending prejudice, harmony of science and religion and world peace are key principles.
+p Daily obligatory prayer and a nineteen-day fast each year; there are no clergy, and elected councils guide the community. Naw-Rúz is the new year and Ridván the greatest festival. The world centre is in Haifa and Akka.
+t The writings of the Báb, Bahá'u'lláh and 'Abdu'l-Bahá, above all the Kitáb-i-Aqdas and the Kitáb-i-Íqán.
+bahai|Bahá'í|The community keeps a single administrative order to avoid division; its highest body is the Universal House of Justice.
+#zoroastrian
+o Zoroastrianism arose in ancient Iran from the teaching of the prophet Zarathustra. It is among the oldest living religions and was influential in the Persian empires.
+b Ahura Mazda, the Wise Lord, is the source of goodness and order (asha). Good struggles with falsehood and destruction, and people choose sides by free will. Good thoughts, good words, good deeds is the core counsel. It teaches judgement, paradise and the renewal of the world.
+p Fire is kept in fire temples as a symbol of purity and divine light; it is not worshipped itself. Young people join by putting on the sacred cord, the kusti. Nowruz and the seasonal feasts (gahambars) are celebrated.
+t The Avesta; its oldest part is the Gathas, hymns attributed to Zarathustra.
+parsi|Zoroastrian / Parsi|The two main communities are the Zoroastrians of Iran and the Parsis, whose ancestors moved to India centuries ago; calendars and some customs differ.
+#eastasian
+o This group brings together traditions that live side by side in East Asia: Taoism, Confucianism and folk religion in China, and Shinto in Japan. Many people practise several at once, along with Buddhism.
+b Harmony is the key idea: between people and nature, family, society and ancestors. Taoism follows the Tao (the Way), Confucianism stresses virtue and responsible relationships, and Shinto honours sacred presences (kami) and purification.
+p Honouring ancestors, visiting temples and shrines, offering incense and seasonal festivals are common. Lunar New Year, Qingming, the Mid-Autumn Festival and Japan's New Year shrine visit (hatsumode) stand out.
+t The Tao Te Ching and Zhuangzi; the Analects of Confucius and the classics; for Shinto the accounts in the Kojiki and Nihon Shoki.
+tao|Taoism|Linked with Laozi and Zhuangzi; teaches effortless action (wu wei), simplicity and naturalness. It has priests, temples and practices for body and spirit.
+confucian|Confucianism|The teaching of Confucius (551–479 BCE): humaneness (ren), ritual and courtesy (li) and respect for parents. Whether it is a religion or a philosophy is debated.
+shinto|Shinto|Japan's native tradition, with no founder. The torii gate, purification rites and local festivals (matsuri) are its signs.
+chinesefolk|Chinese folk religion|Blends local gods, guardian spirits and ancestor veneration with Taoist, Buddhist and Confucian elements.
+#shaman
+o Shamanism and nature faiths are not one religion but a general name for old and revived traditions of many peoples. Most were passed on by word of mouth and vary greatly by region.
+b Nature is held to be alive and sacred; mountains, waters, trees and ancestors may have spirits. The shaman mediates through ritual between the visible world and the spirit world, seeking healing, protection and balance.
+p Ceremonies with drum, chant and dance, offerings to ancestors and nature, and solstice and equinox celebrations are common. Practice is closely tied to a community's land and way of life.
+t There is no single scripture; knowledge lives in epics, chants and teaching from master to apprentice.
+tengri|Tengrism (Turkic)|Among early Turkic and Central Asian peoples: the Sky God Tengri, spirits of earth and water and respect for ancestors. Some customs left traces in Anatolian culture.
+mongol|Mongolian / Siberian shamanism|The shaman reaches the spirits in trance to the sound of the drum; alive among Buryat, Tuvan, Yakut and Mongol communities.
+muism|Korean Muism|Ritual specialists, mostly women called mudang, hold gut ceremonies for healing and good fortune.
+pagan|Neo-pagan / Celtic|Modern reinterpretations of pre-Christian European beliefs; a wheel of eight seasonal festivals is widely kept.

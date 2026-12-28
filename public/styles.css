@@ -176,3 +176,11 @@ dialog::backdrop{background:rgba(3,6,16,.6);backdrop-filter:blur(3px)}
   .skybar{padding-inline-start:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+#dinDg{width:min(720px,94vw)}
+.din-govde h3{font-size:.95rem;margin:14px 0 4px;color:var(--pirinc)}
+.din-govde p{margin:0;line-height:1.65}
+.din-govde ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.din-govde li{padding:10px 12px;border:1px solid var(--cizgi);border-radius:12px;line-height:1.55}
+.din-govde li strong{display:block}
+.din-govde .soluk{margin-top:14px}

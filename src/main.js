@@ -6,6 +6,7 @@ import { OLAYLAR } from "./events.js";
 import { yilOlaylari, isoUTC, addDays, iki } from "./calc.js";
 import { createSky } from "./sky.js";
 import { initBooks } from "./books.js";
+import { initReligions } from "./religions.js";
 import { cloudReady, saveRegistration, deleteRegistration, MIN_CLOUD_AGE } from "./cloud.js";
 
 const $ = id => document.getElementById(id);
@@ -16,6 +17,7 @@ const depo = {
 };
 const sky = createSky($("sky"));
 let books = null;
+let dinBilgi;
 
 // ---------- DİL ----------
 const DESTEKLI = Object.keys(DILLER);
@@ -387,13 +389,9 @@ function ciplariCiz(){
     b.append(metin); b.onclick = tikla; k.append(b);
   };
   yap(t("tumu"), null, filtre.size === TK_DINLER.length, () => { filtre = new Set(TK_DINLER); takvimiCiz(); });
-  if (dinKodu() !== "none") yap(t("benim"), RENK[profil.din], filtre.size === 1 && filtre.has(profil.din), () => { filtre = new Set([profil.din]); takvimiCiz(); });
-  TK_DINLER.forEach(d => yap(dinAdi(d), RENK[d], filtre.has(d) && filtre.size < TK_DINLER.length, () => {
-    if (filtre.size === TK_DINLER.length) filtre = new Set([d]);
-    else if (filtre.has(d)) { filtre.delete(d); if (!filtre.size) filtre = new Set(TK_DINLER); }
-    else filtre.add(d);
-    takvimiCiz();
-  }));
+  const dinSec = d => { filtre = new Set([d]); takvimiCiz(); dinBilgi.ac(d); };
+  if (dinKodu() !== "none") yap(t("benim"), RENK[profil.din], filtre.size === 1 && filtre.has(profil.din), () => dinSec(profil.din));
+  TK_DINLER.forEach(d => yap(dinAdi(d), RENK[d], filtre.has(d) && filtre.size < TK_DINLER.length, () => dinSec(d)));
 }
 
 function olayDugmesi(x, gun){
@@ -593,6 +591,7 @@ function dilUygula(){
   ilceleriDoldur($("il").value || seciliIl); $("ilce").value = seciliIlce;
   sonCizim = ""; yenidenCiz();
   if (books) books.onLanguage();
+  if (dinBilgi) dinBilgi.onLanguage();
 }
 function yenidenCiz(){
   if (vakit) geriSayimiGuncelle(simdi());
@@ -674,6 +673,7 @@ tarihSecildi();
 }
 setInterval(saatiGuncelle, 1000);
 setInterval(() => havaYukle(istekNo), 15 * 60 * 1000);
+dinBilgi = initReligions({$, t, getLang: () => dil, dinAdi, RENK});
 books = initBooks({$, t, getLang: () => dil, getRel: () => dinKodu(), langs: DILLER});
 setTimeout(() => books.start(), 300);
 if (depo.oku("ft_sil_bekliyor") === "1") bulutuSil();
