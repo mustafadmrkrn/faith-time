@@ -1,0 +1,99 @@
+@Origine|Croyances principales|Culte et vie|Textes sacrés|Courants et confessions|Ceci est un résumé ; croyances et pratiques varient selon les communautés.
+#islam
+o L'islam est né en Arabie, à La Mecque et à Médine, au début du VIIe siècle avec la prédication du prophète Mahomet. Le mot évoque la soumission à Dieu et la paix. Les musulmans y voient l'aboutissement du même appel monothéiste qu'Abraham, Moïse et Jésus.
+b Dieu est unique et sans associé. On croit en Dieu, aux anges, aux livres révélés, aux prophètes, au Jour du jugement et au décret divin. Mahomet est le dernier prophète. Chacun répond de ses actes ; justice, miséricorde et bon caractère sont essentiels.
+p Les cinq piliers sont la profession de foi, cinq prières par jour, le jeûne du ramadan, l'aumône (zakat) et, pour qui le peut, le pèlerinage à La Mecque une fois dans la vie. La prière du vendredi est collective. L'Aïd al-Fitr et l'Aïd al-Adha sont les grandes fêtes.
+t Le Coran, tenu pour la parole de Dieu révélée en arabe, compte 114 chapitres. Les paroles et l'exemple du Prophète sont transmis par les hadiths et la sunna.
+hanafi|Sunnite – hanafite|Suit Abou Hanifa et laisse une large place au raisonnement par analogie. Répandu en Turquie, dans les Balkans, en Asie centrale et du Sud.
+shafii|Sunnite – chaféite|Suit la méthode juridique d'al-Chafii. Répandu en Afrique de l'Est, en Asie du Sud-Est, en Égypte et chez les Kurdes.
+maliki|Sunnite – malikite|Suit Malik ibn Anas et valorise la pratique des gens de Médine. Répandu en Afrique du Nord et de l'Ouest.
+hanbali|Sunnite – hanbalite|Suit Ahmad ibn Hanbal et s'attache au texte des Écritures et des hadiths. Surtout en Arabie.
+twelver|Chiite – duodécimain|La direction revient à Ali et à douze imams de sa lignée ; le douzième, le Mahdi, est occulté. Iran, Irak, Azerbaïdjan, Liban.
+ismaili|Chiite – ismaélien|Suit la lignée d'Ismaïl ibn Jafar et insiste sur le sens intérieur du Coran. La branche principale reconnaît l'Aga Khan.
+zaidi|Chiite – zaïdite|Suit Zayd ibn Ali ; l'école chiite la plus proche du droit sunnite. Surtout au Yémen.
+alevi|Alévi-bektachi|L'amour d'Ali et de la famille du Prophète est central, avec Haci Bektas Veli pour guide. Le culte est le cem, avec chants poétiques et danse semah. Anatolie et Balkans.
+ibadi|Ibadite|Branche ancienne distincte du sunnisme et du chiisme, modérée et communautaire. Majoritaire à Oman.
+sufi|Soufisme|Non pas une secte, mais la dimension mystique de l'islam : souvenir de Dieu (dhikr), discipline intérieure et amour divin.
+#christian
+o Le christianisme est né dans la Palestine romaine du Ier siècle, au sein du judaïsme, autour de Jésus de Nazareth. Les apôtres, surtout Paul, l'ont répandu en Méditerranée ; au IVe siècle il devint la religion de l'Empire romain. C'est aujourd'hui la première religion du monde.
+b Il y a un seul Dieu, que la plupart comprennent comme Trinité : Père, Fils et Saint-Esprit. Jésus est le Fils de Dieu et le Messie, mort sur la croix et ressuscité le troisième jour. Le salut est lié à la grâce et à la foi ; aimer Dieu et son prochain est le grand commandement.
+p Le culte du dimanche, la prière, le baptême et l'eucharistie sont centraux. Noël célèbre la naissance de Jésus et Pâques sa résurrection. Le Carême est un temps de préparation et de jeûne. La charité tient une grande place.
+t La Bible : l'Ancien Testament, enraciné dans les Écritures juives, et le Nouveau Testament, sur la vie de Jésus et l'Église primitive.
+catholic|Catholique|La plus grande Église, dirigée par le pape. Sept sacrements, vénération de Marie et des saints.
+orthodox|Orthodoxe|Communion d'Églises autonomes ; le patriarche de Constantinople est le premier en honneur. Icônes et liturgie ancienne.
+protestant|Protestante|Issue de la Réforme du XVIe siècle avec Luther et Calvin. Autorité de la Bible et salut par la foi ; nombreuses Églises.
+anglican|Anglicane|Née de l'Église d'Angleterre, elle unit héritage liturgique catholique et pensée réformée ; l'archevêque de Cantorbéry en est la figure symbolique.
+armenian|Apostolique arménienne|Selon la tradition fondée par les apôtres Thaddée et Barthélemy ; l'Arménie est vue comme le premier État chrétien.
+coptic|Copte / Tewahedo éthiopienne|Anciennes Églises d'Égypte et d'Éthiopie insistant sur l'unique nature unie du Christ ; longs jeûnes.
+#judaism
+o Le judaïsme est l'une des plus anciennes religions monothéistes, vieille de plus de trois mille ans. Selon la tradition, Dieu fit alliance avec Abraham et donna la Torah à Israël par Moïse au Sinaï. C'est à la fois une religion, une histoire et la culture d'un peuple.
+b Dieu est un, sans forme corporelle, et agit dans l'histoire. L'alliance demande d'observer les commandements (mitsvot). La justice, la charité et la réparation du monde (tikoun olam) comptent beaucoup. Beaucoup attendent un Messie.
+p Le chabbat, du vendredi soir au samedi soir, est un jour de repos et de prière. Trois offices quotidiens ; la synagogue est maison de prière et d'étude. L'alimentation suit la cacherout. Roch Hachana, Yom Kippour, Souccot, Hanoucca et Pessah sont les grandes fêtes.
+t Le Tanakh (Torah, Prophètes et Écrits) est le fondement. La Michna et le Talmud rassemblent la tradition orale.
+orthodox|Orthodoxe|Tient la Torah écrite et orale pour obligatoire et divine et observe soigneusement la loi juive (halakha).
+hasidic|Hassidique|Né en Europe orientale au XVIIIe siècle avec le Baal Shem Tov. Joie, mystique et attachement au rabbi.
+conservative|Massorti (conservateur)|Garde la loi traditionnelle tout en reconnaissant son évolution historique ; changements décidés par des conseils de sages.
+reform|Réformé / libéral|Apparu en Allemagne au XIXe siècle. Priorité à l'éthique, rites réinterprétés, égalité des femmes et des hommes.
+karaite|Karaïte|N'accepte que la Bible hébraïque écrite, pas l'autorité du Talmud. Petite communauté.
+samaritan|Samaritain|N'accepte que son propre texte de la Torah ; le mont Garizim est son centre sacré. Quelques centaines de fidèles.
+#hindu
+o L'hindouisme n'a pas de fondateur unique : c'est un ensemble de traditions formées au fil des millénaires dans le sous-continent indien. On l'appelle Sanatana Dharma, l'ordre éternel. C'est la troisième religion du monde.
+b Beaucoup croient en une réalité suprême, le Brahman, dont les dieux et déesses sont les visages. Le soi (atman) renaît dans un cycle (samsara) marqué par les actes (karma). Le but est la délivrance (moksha). Le dharma est la vie juste et le devoir.
+p La puja à la maison et au temple, les mantras, la méditation, le yoga et les pèlerinages sont courants. Diwali est la fête des lumières, Holi celle des couleurs. La non-violence (ahimsa) conduit beaucoup au végétarisme.
+t Les Védas et les Upanishads sont les plus anciens ; on aime le Ramayana, le Mahabharata avec la Bhagavad Gita et les Puranas.
+vaishnava|Vishnouisme|Adore Vishnou comme suprême, ainsi que ses formes Rama et Krishna, avec une dévotion aimante (bhakti).
+shaiva|Shivaïsme|Tient Shiva pour la réalité suprême ; forte tradition de méditation, de yoga et d'ascèse.
+shakta|Shaktisme|Vénère la puissance divine comme Déesse Mère (Shakti, Durga, Kali) ; fort au Bengale et en Assam.
+smarta|Smarta|Proche de la philosophie advaita ; honore plusieurs divinités comme formes d'une seule réalité.
+#buddhism
+o Le bouddhisme est né il y a environ 2500 ans dans le nord de l'Inde avec Siddhartha Gautama, appelé Bouddha, l'éveillé. Son enseignement s'est répandu en Asie puis dans le monde.
+b Les Quatre Nobles Vérités sont la base : la vie comporte la souffrance ; elle naît du désir et de l'attachement ; elle peut cesser ; la voie est le Noble Sentier octuple. Tout est impermanent et il n'y a pas de soi immuable. Le but est le nirvana. Un dieu créateur n'est pas central.
+p Méditation, préceptes éthiques, compassion et générosité. La communauté monastique (sangha) préserve l'enseignement. Vesak est le jour le plus important.
+t Le canon pali, les sutras mahayana et le canon tibétain. Le Dhammapada est un court texte très aimé.
+theravada|Theravada|La doctrine des Anciens, fondée sur le canon pali, avec une forte vie monastique. Sri Lanka, Thaïlande, Birmanie, Cambodge.
+mahayana|Mahayana|Le Grand Véhicule, avec l'idéal du bodhisattva qui œuvre à la libération de tous. Chine, Japon, Corée, Vietnam.
+vajrayana|Vajrayana (tibétain)|Mantras, visualisation et pratiques tantriques transmises de maître à disciple. Tibet, Bhoutan, Mongolie.
+zen|Zen|Issu du mahayana ; centré sur la méditation assise (zazen) et la compréhension directe.
+#sikh
+o Le sikhisme a commencé avec Guru Nanak au Pendjab à la fin du XVe siècle. Neuf autres gurus ont formé la communauté ; après le dixième, la guidance est passée à l'Écriture et à la communauté.
+b Il y a un seul Dieu sans forme et tous sont égaux devant lui ; les castes sont rejetées. Se souvenir de Dieu, gagner honnêtement sa vie et partager sont les devoirs de base.
+p Au gurdwara on chante des hymnes (kirtan) et la cuisine commune gratuite (langar) sert chacun. La Khalsa porte cinq signes : cheveux non coupés, peigne, bracelet d'acier, sous-vêtement particulier et petit poignard. Vaisakhi est une grande fête.
+t Le Guru Granth Sahib est vénéré comme guru vivant et contient aussi des vers de saints hindous et musulmans.
+sikh|Sikh|La communauté principale s'unit autour d'une Écriture et d'un code de conduite ; rejoindre la Khalsa est un engagement personnel.
+#jain
+o Le jaïnisme est l'une des plus anciennes traditions de l'Inde. Mahavira, dernier des vingt-quatre Tirthankaras, vécut vers le VIe siècle av. J.-C., contemporain du Bouddha.
+b L'univers est éternel, sans dieu créateur. Tout être vivant a une âme et le karma s'y colle comme une matière subtile. La non-violence (ahimsa) est le principe suprême, avec la vérité, ne pas voler, la chasteté et le détachement.
+p Végétarisme strict, jeûne, méditation et grand soin de ne rien blesser. Paryushana est un temps de jeûne et de pardon.
+t Les Agamas et leurs commentaires ; le Tattvartha Sutra est respecté par les deux branches.
+svetambara|Svetambara|Moines et nonnes vêtus de blanc ; ils tiennent les Agamas pour conservés. Gujarat et Rajasthan.
+digambara|Digambara|Les moines les plus avancés ne possèdent rien, pas même de vêtements. Fort dans le sud de l'Inde.
+#bahai
+o La foi baha'ie est née en Iran au XIXe siècle. Après le Bab, Baha'u'llah (1817–1892) annonça un nouveau message de Dieu.
+b Dieu est un, les grandes religions ont une même source et l'humanité est une seule famille. Égalité des femmes et des hommes, fin des préjugés, accord de la science et de la religion et paix mondiale.
+p Prière quotidienne et jeûne annuel de dix-neuf jours ; pas de clergé, des conseils élus guident la communauté. Naw-Rouz est le nouvel an et Ridvan la plus grande fête. Le centre mondial est à Haïfa et Acre.
+t Les écrits du Bab, de Baha'u'llah et d'Abdu'l-Baha, surtout le Kitab-i-Aqdas et le Kitab-i-Iqan.
+bahai|Baha'ie|La communauté garde un seul ordre administratif ; sa plus haute instance est la Maison universelle de justice.
+#zoroastrian
+o Le zoroastrisme est né dans l'Iran ancien avec le prophète Zarathoustra. C'est l'une des plus anciennes religions vivantes ; elle a marqué les empires perses.
+b Ahura Mazda, le Seigneur sage, est la source du bien et de l'ordre (asha). Le bien lutte contre le mensonge et chacun choisit librement. Bonnes pensées, bonnes paroles, bonnes actions.
+p Le feu est gardé dans des temples comme symbole de pureté et de lumière ; il n'est pas adoré en lui-même. On entre dans la communauté en ceignant le cordon sacré (kusti). On fête Norouz.
+t L'Avesta ; sa partie la plus ancienne est les Gathas.
+parsi|Zoroastrien / parsi|Les deux communautés principales sont les zoroastriens d'Iran et les Parsis de l'Inde.
+#eastasian
+o Ce groupe réunit des traditions qui coexistent en Asie de l'Est : taoïsme, confucianisme et religion populaire en Chine, shinto au Japon. Beaucoup en pratiquent plusieurs, avec le bouddhisme.
+b L'harmonie est l'idée clé entre les personnes, la nature, la famille, la société et les ancêtres. Le taoïsme suit le Tao, le confucianisme insiste sur la vertu et le shinto honore les kami.
+p Honorer les ancêtres, visiter temples et sanctuaires, offrir de l'encens et célébrer les fêtes saisonnières comme le Nouvel An lunaire.
+t Le Tao Te King et le Zhuangzi ; les Entretiens de Confucius ; le Kojiki et le Nihon Shoki.
+tao|Taoïsme|Lié à Laozi et Zhuangzi ; enseigne l'agir sans effort (wu wei), la simplicité et le naturel.
+confucian|Confucianisme|Enseignement de Confucius (551–479 av. J.-C.) : humanité (ren), rite et courtoisie (li), respect des parents.
+shinto|Shinto|Tradition propre au Japon, sans fondateur, avec le portique torii, des rites de purification et des fêtes locales.
+chinesefolk|Religion populaire chinoise|Mêle dieux locaux et culte des ancêtres à des éléments taoïstes, bouddhistes et confucéens.
+#shaman
+o Le chamanisme et les religions de la nature ne forment pas une seule religion : c'est un nom général pour des traditions anciennes ou renaissantes de nombreux peuples, surtout orales.
+b La nature est vue comme vivante et sacrée. Le chaman sert d'intermédiaire par le rite entre le monde visible et celui des esprits, pour guérir et équilibrer.
+p Cérémonies avec tambour, chant et danse, offrandes, fêtes des solstices et des équinoxes.
+t Pas d'Écriture unique ; le savoir vit dans les épopées, les chants et la transmission de maître à apprenti.
+tengri|Tengrisme (turc)|Chez les anciens peuples turcs : le dieu du ciel Tengri, les esprits de la terre et de l'eau et les ancêtres.
+mongol|Chamanisme mongol / sibérien|Le chaman entre en transe au son du tambour ; vivant chez les Bouriates, Touvas, Iakoutes et Mongols.
+muism|Muïsme coréen|Des spécialistes, surtout des femmes appelées mudang, célèbrent des rites gut de guérison et de bonheur.
+pagan|Néopaganisme / celtique|Réinterprétations modernes de croyances européennes préchrétiennes, avec huit fêtes saisonnières.
